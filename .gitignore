@@ -1,6 +1,13 @@
 # Von Python und pytest erzeugte Dateien
 __pycache__/
 .pytest_cache/
+.coverage
 
 # Virtuelle Umgebung
 .venv/
+
+# nix-direnv
+default.nix
+shell.nix
+flake.nix
+.envrc
