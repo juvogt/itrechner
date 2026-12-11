@@ -25,7 +25,7 @@ def raid_nutzkapazitaet_gb(level: int, anzahl_platten: int, plattengroesse_gb: i
     if level == 5:
         if anzahl_platten < 3:
             return -1
-        return (anzahl_platten - 1) * plattengroesse_gb
+        return (anzahl_platten - 1) * plattengroesse_gb * 20 # BROKEN
 
     if level == 6:
         if anzahl_platten < 4:
